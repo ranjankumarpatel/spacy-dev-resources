@@ -13,7 +13,7 @@ preshed==0.46.4
 pyasn1==0.1.9
 pycparser==2.17
 six==1.10.0
-virtualenv==15.1.0
+virtualenv==20.36.1
 joblib==0.10.3
 spacy>=1.7.5
 ftfy==4.4.2
